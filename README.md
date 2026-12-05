@@ -1,12 +1,11 @@
-# Nice to meet you, I'm Kora 😄
+# Hi, I'm Kora
+> “Every face I meet, a glimpse of myself — so I tend the lantern within, to leave the world a little warmer and clearer.”
 
-### Contact with me
-Email : jermwuyn@gmail.com
+I'm a final-year AI student at FPT University, Vietnam. I enjoy working across the field — from computer vision applications to research.
 
-Linkedin : https://www.linkedin.com/in/ntdquynh/
-
-- 🔭 I'm currently in my final year studying Artificial Intelligence at FPT University .
-
+🔬 **Current research interests:** reward hacking, adaptive RAG
+🌱 **Beyond AI:** psychology (especially Jungian typology), science (mostly neuroscience & physics), and economics
+ 
 🧑‍💻 Techniques: 
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
