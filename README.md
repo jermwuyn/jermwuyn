@@ -1,7 +1,7 @@
 # Hi, I'm Kora
 > “Every face I meet, a glimpse of myself — so I tend the lantern within, to leave the world a little warmer and clearer.”
 
-I'm a final-year AI student at FPT University, Vietnam. I enjoy working across the field — from computer vision applications to research.
+I'm a final-year AI Engineer at FPT University, Vietnam. I enjoy working across the field — from computer vision applications to research.
 
 🔬 **Current research interests:** reward hacking, adaptive RAG
 🌱 **Beyond AI:** psychology (especially Jungian typology), science (mostly neuroscience & physics), and economics
