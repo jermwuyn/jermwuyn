@@ -4,6 +4,7 @@
 I'm a final-year AI Engineer at FPT University, Vietnam. I enjoy working across the field — from computer vision applications to research.
 
 🔬 **Current research interests:** reward hacking, adaptive RAG
+
 🌱 **Beyond AI:** psychology (especially Jungian typology), science (mostly neuroscience & physics), and economics
  
 🧑‍💻 Techniques: 
