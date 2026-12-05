@@ -1,14 +1,11 @@
 # Nice to meet you, I'm Kora 😄
-I'm passionate about Artificial Intelligence, Competitive Programming and Backend Develop.
 
 ### Contact with me
 Email : jermwuyn@gmail.com
 
 Linkedin : https://www.linkedin.com/in/ntdquynh/
 
-- 🔭 I'm currently during the internship period on FPT Software.
-- 🌱 I’m also in love with Psychoanalysis(Typology), Science(Neuroscience & Physics mostly) and Economics.
-- ⚡ Fun fact: I have an personal Facebook Page (You, I and the Self) where i post about Typology.
+- 🔭 I'm currently in my final year studying Artificial Intelligence at FPT University .
 
 🧑‍💻 Techniques: 
 
